@@ -1,0 +1,473 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Paytone+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Paytone+One&display=swap');
+           
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0D0D0E;
+    height: 7000px;
+    overflow-x: hidden;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.logo{
+    font-family:sans-serif;
+    background-image: url(./photo/IMAGE\ \(43\).png);
+    background-repeat: no-repeat;
+    padding: 792px 688px;
+    position: absolute;
+    left: 730px;
+}
+
+.img1{
+    position: absolute;
+    top: 10px;
+    left: -635px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    position: absolute;
+    top: 30px;
+    left: -500px;
+}
+
+.btn1{
+    font-family: "Paytone One", sans-serif;
+    width: 215px;
+    height: 40px;
+    background-color: #D400B3;
+    color: white;
+    letter-spacing: 1px;
+    position: absolute;
+    top: 16px;
+    left: 1200px;
+}
+
+
+.div-body{
+    position: relative;
+    top: 123px;
+    left: 120px;
+}
+
+.div-text{
+    position: relative;
+    top: 30px;
+    left: -20px;
+}
+
+.div-text h1{
+    font-family: "Paytone One", sans-serif;
+    font-size: 84px;
+    color: white;
+    margin: 10px 0 20px;
+}
+
+.div-text p{
+    font-family: "Source Code Pro", monospace;
+    color: #E5E5E5;
+    margin: 10px 0 20px;
+}
+
+.div-text h2{
+    font-family: "Paytone One", sans-serif;
+    color: white;
+    font-size: 32px;
+    position: relative;
+    top: 80px;
+    left: 150px;
+}
+
+.img2{
+    position: absolute;
+    top: 535px;
+    left: 360px;
+}
+
+.img3{
+    position: absolute;
+    left: 680px;
+    top: 350px;
+}
+
+.div-text2 p{
+    font-family: "Source Code Pro", monospace ;
+    color:#E5E5E5 ;
+    position:relative ;
+    top: 400px;
+    left: 100px;
+    line-height: 1.5;
+}
+
+.div-text2{
+    display: flex;
+    gap: 70px;
+}
+
+.div-text2 h2{
+    font-family: "Paytone One", sans-serif;
+    color: white;
+    position: relative;
+    top: 410px;
+    left: 300px;
+    font-size: 56px;
+}
+
+.div-text2 small{
+    font-family: "Source Code Pro", monospace ;
+    color:#E5E5E5 ;
+    position: relative;
+    letter-spacing: 2px;
+    top: 500px;
+    left: -160px;
+}
+
+.div-img{
+    position: absolute;
+    top: 1200px;
+    letter-spacing: 100px;
+    line-height: 10;
+}
+
+.div-img2{
+    position: relative;
+    left: 25px;
+}
+.div-image {
+    position: absolute;
+    top: 1200px;
+}
+
+.div-imgprt1 {
+    display: flex;
+    gap: 119px;
+}
+
+.div-imgprt2 {
+    display: flex;
+    gap: 119px;
+}
+
+.nft-example {
+    color: white;
+    position: absolute;
+    top: 2300px;
+}
+
+.div-banner {
+    border: 2px solid #858586;
+    background-color: #262627;
+    padding-top: 80px;
+    padding-left: 20px;
+    padding-right: 120px;
+    padding-bottom: 50px;
+    width: 400px;
+    position: relative;
+}
+
+.nft-example h1 {
+    width: 100vw;
+    text-align: center;
+    font-family: "Paytone One", sans-serif;
+    font-size: 45px;
+}
+
+.random-banners {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+
+}
+
+.random-banners h3 {
+    font-family: "Paytone One", sans-serif;
+}
+
+.random-banners p {
+    font-family: "Source Sans Pro";
+}
+
+.div-line {
+    width: 100px;
+    height: 2px;
+    background: #858586;
+    transform: rotate(45deg);
+    position: absolute;
+    bottom: 249px;
+    left: 312px;
+}
+
+.nft-authors {
+    color: white;
+    position: absolute;
+    top: 2900px;
+    margin-left: 140px;
+}
+
+.div-shaxzod {
+    display: flex;
+    gap: 120px;
+}
+
+.nft-authors h1 {
+    font-family: "Paytone One";
+    font-size: 45px;
+}
+
+.div-shaxzod h2 {
+    font-family: "Paytone One";
+}
+
+.div-shaxzod p {
+    font-family: "Source Sans Pro";
+}
+
+.fixingbugs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.purple {
+    color: #D400B3;
+}
+
+.narsacha {
+    position: absolute;
+    right: 190px;
+    top: 1870px;
+}
+
+.Viewmarkt {
+    position: absolute;
+    right: 60px;
+    top: 1890px;
+}
+
+
+/* RANDOM CLASS */
+
+.child-block {
+    width: 727px;
+    height: 180px;
+    background-color:#262627;
+    padding-left: 100px;
+    padding-top: 80px;
+    font-family: "paytone one", sans-serif;
+}
+
+.child-block p {
+    color: white;
+}
+
+.random-class {
+    display: flex;
+    gap: 50px;
+    position: absolute;
+    top: 5000px;
+    line-height: 30px;
+}
+
+
+/* POPULAR ARTISTS */
+
+
+.Popular-artists {
+    font-family: "paytone one", sans-serif;
+    color: white;
+    display: flex;
+    position: absolute;
+    top: 75px;
+    right: -550px;
+    font-size: 40px;
+}
+
+.Popular-artists-block {
+    position: absolute;
+    top: 5400px;
+    display: flex;
+    color: white;
+    margin-left: 10%;
+    gap: 30px;
+}
+
+
+.famous-artits {
+    position: relative;
+}
+
+.artists-class {
+    position: absolute;
+    right: 150px;
+    bottom: -20px;
+}
+
+.Popular-artists-div {
+    display: flex;
+    width: fit-content;
+    gap: 40px;
+}
+
+
+/* LAST PART */ 
+
+
+.last-part {
+    position: absolute;
+    top: 5900px;
+}
+
+.last-part-text {
+    width: 100vw;
+    text-align: center;
+    color: white;
+}
+
+.last-part-text h1 {
+    font-family: "paytone one", sans-serif;
+    font-size: 50px;
+}
+
+.photo {
+    width: 350px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 50px;
+    background-color: rgba(196, 196, 196, 0.2);
+    border: 1px solid #E5E5E54D;
+}
+
+.adinokiy-volk {
+    width: 280px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 60px;
+    background-color: rgba(196, 196, 196, 0.2);
+    border: 1px solid #E5E5E54D;
+    position: absolute;
+    left: 41%;
+    top: 385px;
+}
+
+.last-part-div {
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-top: 130px;
+}
+
+.obichniy-qol {
+    position: absolute;
+    left: 35%;
+    top: 300px;
+}
+
+.photo img {
+    width: 100%;
+}
+
+/* INPUT PART */
+
+.input-part {
+    position: absolute;
+    top: 900px;
+    left: 10%;
+    width: 1200px;
+    height: 523px;
+    color: white;
+    background-color: #262627;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: -1;
+    padding-top: 50px;
+    border-bottom: 5px solid #D400B3;
+}
+
+.input-part h1 {
+    font-family: "Paytone One", sans-serif;
+    font-size: 40px;
+    margin: 10px;
+}
+
+.input-part p {
+    font-family: "Source Code Pro", monospace;
+    color: #E5E5E5;
+    font-size: 15px;
+    margin: 10px;
+}
+
+input {
+    background-color: #C4C4C41A;
+    border: 1px solid #E5E5E54D;
+    color: white;
+    width: 456px;
+    height: 50px;
+    font-size: 20px;
+}
+
+input::placeholder {
+    color: white;
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+.input-div {
+    display: flex;
+    margin-top: 30px;
+}
+
+/* footer */
+
+footer {
+    position: absolute;
+    top: 7500px;
+    margin-left: 150px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+
+.footer-logo {
+    font-family:sans-serif;
+    background-repeat: no-repeat;
+    padding: 792px 688px;
+    position: absolute;
+    left: 630px;
+}
+
+.media-class {
+    position: absolute;
+    right: -350px;
+    margin-top: 10px;
+}
+
+footer p {
+    font-family: "Source Code Pro", monospace;
+    color: #E5E5E5;
+    margin-top: 175px;
+    font-size: 15px;
+    margin-left: 160px;
+}
+
